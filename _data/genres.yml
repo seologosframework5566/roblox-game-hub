@@ -1,0 +1,47 @@
+- name: Adventure
+  slug: adventure
+  summary: Exploration, quests, map discovery, and progression across worlds.
+
+- name: RPG
+  slug: rpg
+  summary: Character leveling, stats, classes, abilities, and gear progression.
+
+- name: Horror
+  slug: horror
+  summary: Tense atmosphere, hiding or surviving threats, and jump-scare encounters.
+
+- name: Simulator
+  slug: simulator
+  summary: Incremental upgrades, resource farming, pets or boosts, and rebirth loops.
+
+- name: Tycoon
+  slug: tycoon
+  summary: Base building, automated droppers, cash flow management, and upgrades.
+
+- name: Fighting
+  slug: fighting
+  summary: Close-quarters combat, combos, parries, weapons, and PvP duels.
+
+- name: FPS
+  slug: fps
+  summary: First-person aiming, movement mechanics, loadouts, and objective matches.
+
+- name: Survival
+  slug: survival
+  summary: Gathering materials, crafting, managing hunger or health, and enduring hazards.
+
+- name: Teamwork
+  slug: teamwork
+  summary: Cooperative roles, puzzle coordination, and group objectives.
+
+- name: Roleplay
+  slug: roleplay
+  summary: Social storytelling, houses or jobs, outfits, and community hangouts.
+
+- name: Obby
+  slug: obby
+  summary: Obstacle courses, platforming jumps, timing, and checkpoint climbs.
+
+- name: Strategy
+  slug: strategy
+  summary: Unit placement, economy control, counter-picks, and tactical planning.
