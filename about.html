@@ -1,0 +1,81 @@
+---
+layout: default
+title: About
+description: Learn how ROBLOX GAME HUB is organized, how game data is kept accurate, and how to add new games using Jekyll and GitHub Pages.
+permalink: /about/
+---
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Site Structure &amp; Data Notes</p>
+    <h1 class="page-title">About {{ site.title }}</h1>
+    <p class="page-subtitle">
+      {{ site.title }} is a static website built with Jekyll, HTML, CSS, JavaScript, and YAML data files and hosted for free on GitHub Pages.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cards-grid">
+      <article class="info-card">
+        <span class="badge badge-genre">Centralized Data</span>
+        <h2 class="card-title">Single Source of Truth</h2>
+        <p class="card-desc">
+          All {{ site.data.games.size }} games live in <code>_data/games.yml</code>, all 12 genres live in <code>_data/genres.yml</code>, and navigation links live in <code>_data/navigation.yml</code>. Updating one YAML entry updates the site automatically on rebuild.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <span class="badge badge-difficulty">Data Accuracy</span>
+        <h2 class="card-title">Verified vs. Unverified Figures</h2>
+        <p class="card-desc">
+          Live player counts change constantly and are marked <strong>Not publicly verified</strong> whenever a static verified number is not confirmed in the dataset rather than guessed.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <span class="badge badge-genre">Beginner Friendly</span>
+        <h2 class="card-title">How to Add More Games</h2>
+        <p class="card-desc">
+          Open <code>_data/games.yml</code> in GitHub, copy an existing game block at the bottom, update its <code>id</code>, <code>slug</code>, <code>title</code>, <code>genre</code>, and sections, and commit changes.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="detail-card">
+      <h2>Example YAML Block for Adding a Game</h2>
+      <p>Keep indentation aligned with existing entries in <code>_data/games.yml</code> so Jekyll builds cleanly:</p>
+      <pre class="code-snippet"><code>- id: example-game
+  slug: example-game
+  title: Example Game Title
+  creator: Creator Name
+  genre: Adventure
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: true
+  player_count: "Not publicly verified"
+  description: Short overview of what the game is about.
+  objectives: Main goals players work toward.
+  gameplay: How a typical session plays out.
+  features:
+    - Key feature one
+    - Key feature two
+  tips_and_tricks:
+    - Helpful tip one
+  beginner_guide: Steps for starting out smoothly.
+  advanced_guide: Tips for improving over time.
+  strategies:
+    - Reliable approach during play
+  common_mistakes:
+    - Mistake beginners should avoid
+  faqs:
+    - question: Sample question about the game?
+      answer: Clear, direct answer for players.</code></pre>
+    </div>
+  </div>
+</section>
