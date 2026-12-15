@@ -1,0 +1,92 @@
+---
+layout: default
+title: Game Guides
+description: Structured beginner guides, advanced walkthroughs, and genre playbooks across all 12 Roblox genres.
+permalink: /guides/
+---
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Walkthroughs &amp; Progression</p>
+    <h1 class="page-title">Game Guides</h1>
+    <p class="page-subtitle">
+      Follow clear beginner and advanced game plans by genre, or jump directly into any game's full breakdown of objectives, strategies, mistakes to avoid, and FAQs.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">How to Use These Guides</h2>
+        <p class="section-subtitle">Match your approach to your current skill level and the game's core loop.</p>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <article class="info-card guide-card">
+        <div>
+          <span class="badge badge-genre">Beginner Guide</span>
+          <h3 class="card-title">Learn Core Loops First</h3>
+          <p class="card-desc">Focus on map layout, basic controls, safe resource habits, and clear early goals before worrying about rare gear or fast clears.</p>
+        </div>
+        <a class="card-link" href="{{ '/games-directory/' | relative_url }}?difficulty=Beginner">Filter Beginner Games &rarr;</a>
+      </article>
+
+      <article class="info-card guide-card">
+        <div>
+          <span class="badge badge-difficulty">Advanced Guide</span>
+          <h3 class="card-title">Optimize Timing &amp; Economy</h3>
+          <p class="card-desc">Build consistency by reading opponent or entity cues, pacing upgrades or rebirths, and coordinating team roles cleanly.</p>
+        </div>
+        <a class="card-link" href="{{ '/games-directory/' | relative_url }}?difficulty=Intermediate">Filter Intermediate Games &rarr;</a>
+      </article>
+
+      <article class="info-card guide-card">
+        <div>
+          <span class="badge badge-genre">High-Challenge</span>
+          <h3 class="card-title">Precision &amp; Map Mastery</h3>
+          <p class="card-desc">For tough platforming and fast-paced shooters, stay calm under pressure, manage camera and cover angles, and learn from mistakes.</p>
+        </div>
+        <a class="card-link" href="{{ '/games-directory/' | relative_url }}?difficulty=Hard">Filter Hard Games &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Genre Guide Directory</h2>
+        <p class="section-subtitle">Each genre below links to games in that category along with their dedicated guide pages.</p>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      {% for genre in site.data.genres %}
+        <article class="info-card guide-card">
+          <div>
+            <span class="badge badge-genre">{{ genre.name }}</span>
+            <h3 class="card-title">{{ genre.name }} Guide Hub</h3>
+            <p class="card-desc">{{ genre.summary }}</p>
+            <ul class="detail-list">
+              {% assign shown = 0 %}
+              {% for game in site.data.games %}
+                {% if game.genre == genre.name and shown < 3 %}
+                  <li>
+                    <a href="{{ '/games/' | append: game.slug | append: '/' | relative_url }}">{{ game.title }}</a>
+                    <span class="mini-meta">({{ game.difficulty }})</span>
+                  </li>
+                  {% assign shown = shown | plus: 1 %}
+                {% endif %}
+              {% endfor %}
+            </ul>
+          </div>
+          <a class="card-link" href="{{ '/games-directory/' | relative_url }}?genre={{ genre.name | url_encode }}">All {{ genre.name }} Games &rarr;</a>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
