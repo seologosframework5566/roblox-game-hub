@@ -1,0 +1,100 @@
+---
+layout: default
+title: Games Directory
+description: Search and filter all Roblox games by name, genre, or difficulty, and open full guides for each game.
+permalink: /games-directory/
+---
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Searchable Catalog</p>
+    <h1 class="page-title">Games Directory</h1>
+    <p class="page-subtitle">
+      Browse {{ site.data.games.size }} Roblox games across all 12 genres. Filter by genre or difficulty, or type a game title, mechanic, or keyword.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filters-panel" role="region" aria-label="Filter games">
+      <div class="filters-grid">
+        <div class="filter-field">
+          <label class="filter-label" for="directory-search">Search Games</label>
+          <input
+            id="directory-search"
+            class="search-input"
+            type="search"
+            placeholder="Search by game name, creator, or keyword..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="filter-field">
+          <label class="filter-label" for="directory-genre">Genre</label>
+          <select id="directory-genre" class="filter-select">
+            <option value="all">All Genres</option>
+            {% for genre in site.data.genres %}
+              <option value="{{ genre.name }}">{{ genre.name }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label class="filter-label" for="directory-difficulty">Difficulty</label>
+          <select id="directory-difficulty" class="filter-select">
+            <option value="all">All Difficulties</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Hard">Hard</option>
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <button id="directory-reset" class="btn btn-secondary" type="button">Reset</button>
+        </div>
+      </div>
+
+      <p id="directory-count" class="results-summary" aria-live="polite">
+        Showing {{ site.data.games.size }} of {{ site.data.games.size }} games
+      </p>
+    </div>
+
+    <div class="cards-grid">
+      {% for game in site.data.games %}
+        {% assign search_parts = game.description | append: " " | append: game.objectives | append: " " | append: game.gameplay | append: " " | append: game.creator %}
+        <article
+          class="game-card"
+          data-game-card
+          data-title="{{ game.title | escape }}"
+          data-genre="{{ game.genre | escape }}"
+          data-difficulty="{{ game.difficulty | escape }}"
+          data-search="{{ search_parts | escape }}"
+        >
+          <div>
+            <div class="game-card-top">
+              <span class="badge badge-genre">{{ game.genre }}</span>
+              <span class="badge badge-difficulty">{{ game.difficulty }}</span>
+            </div>
+            <h2 class="card-title">
+              <a href="{{ '/games/' | append: game.slug | append: '/' | relative_url }}">{{ game.title }}</a>
+            </h2>
+            <p class="card-desc">{{ game.description }}</p>
+          </div>
+          <div>
+            <div class="game-meta-line">
+              <span>Creator: {{ game.creator | default: "Not publicly verified" }}</span>
+              <span>Players: {{ game.player_count | default: "Not publicly verified" }}</span>
+            </div>
+            <a class="card-link" href="{{ '/games/' | append: game.slug | append: '/' | relative_url }}">View Full Guide &rarr;</a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+
+    <div id="directory-empty" class="empty-state" hidden>
+      <h2>No Matching Games Found</h2>
+      <p>Try clearing your search text or choosing All Genres / All Difficulties.</p>
+    </div>
+  </div>
+</section>
