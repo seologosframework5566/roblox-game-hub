@@ -1,0 +1,31 @@
+title: ROBLOX GAME HUB
+description: >-
+  A beginner-friendly, data-driven Roblox hub featuring searchable games,
+  beginner and advanced guides, tips and tricks, and dedicated game pages.
+baseurl: "/roblox-game-hub"
+url: ""
+
+markdown: kramdown
+permalink: pretty
+
+collections:
+  games:
+    output: true
+    permalink: /games/:slug/
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "games"
+    values:
+      layout: "game"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
