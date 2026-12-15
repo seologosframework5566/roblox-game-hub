@@ -1,0 +1,575 @@
+- id: brookhaven-rp
+  slug: brookhaven-rp
+  title: Brookhaven RP
+  creator: Brookhaven by Voldex
+  genre: Roleplay
+  difficulty: Beginner
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 90.4B+ visits"
+  description: Open-ended town roleplay where players pick houses, drive vehicles, take jobs, and hang out with others in a suburban and city map.
+  objectives: Choose a home or role, explore neighborhoods and secrets, and collaborate or socialize with other players at your own pace.
+  gameplay: Players spawn into a town map with tools to claim houses, customize vehicles, change outfits, and visit locations like schools, hospitals, banks, and shops.
+  features:
+    - Customizable houses and vehicles
+    - Casual town jobs and roleplay props
+    - Hidden rooms and map details to explore
+    - Low-pressure social sandbox gameplay
+  tips_and_tricks:
+    - Check house interiors and basements for hidden switches or secret rooms.
+    - Use smaller or faster vehicles in tight town streets for easier parking.
+    - Switch outfits and roles quickly when joining group roleplay scenes.
+  beginner_guide: Start by claiming an available house on a quiet street, test driving a couple of vehicles, and walking through the main town buildings to learn the map layout.
+  advanced_guide: Coordinate multi-player storylines, customize lighting and house access settings for group scenes, and discover less-obvious map secrets and shortcuts.
+  strategies:
+    - Keep roleplay scenarios clear and respectful so other players want to join in.
+    - Pick a home location near the spots your group uses most to save travel time.
+  common_mistakes:
+    - Expecting strict quests or competitive progression like an RPG.
+    - Leaving house permissions wide open when hosting private scenes.
+  faqs:
+    - question: Does Brookhaven RP have a strict story or win condition?
+      answer: No. It is a sandbox roleplay game focused on creativity, social play, and exploration.
+    - question: Why is the live player count marked as Not publicly verified?
+      answer: Live concurrent player counts change constantly and are not verified as a single static number in this dataset.
+
+- id: steal-a-brainrot
+  slug: steal-a-brainrot
+  title: Steal a Brainrot
+  creator: BRAZILIAN SPYDER
+  genre: Tycoon
+  difficulty: Beginner
+  featured_popular: true
+  recent_addition: true
+  player_count: "Not publicly verified"
+  visits_note: "Around 74.8B+ visits"
+  description: Base-building and character-collecting tycoon game where players earn income from characters in their base, raid rivals, and rebirth for progression.
+  objectives: Grow your base income, protect your collected characters, steal from other players when safe, and complete rebirth milestones.
+  gameplay: Players buy characters that generate money over time, defend their base perimeter, and time attempts to grab targets from opponents while managing rebirth resets.
+  features:
+    - Passive character income generation
+    - Base defense and rival stealing mechanics
+    - Rebirth progression loop
+    - Fast-paced multiplayer server competition
+  tips_and_tricks:
+    - Watch your base before leaving to grab targets from other players.
+    - Invest steady earnings into higher-value characters rather than rushing careless raids.
+    - Plan rebirth timing so you do not lose momentum right before a big upgrade.
+  beginner_guide: Buy starter characters to establish steady income, learn how your base layout works, and practice basic timing before attempting risky steals.
+  advanced_guide: Time raids when rival bases are distracted, optimize cash-to-rebirth cycles, and keep your highest-value income sources protected.
+  strategies:
+    - Balance offense and defense instead of spending every second away from your base.
+    - Reinvest profits steadily so each cycle builds faster than the last.
+  common_mistakes:
+    - Chasing high-tier steals while leaving your own base unguarded.
+    - Rebirthing without understanding what resets or carries over.
+  faqs:
+    - question: Is Steal a Brainrot multiplayer?
+      answer: Yes, interacting with other players' bases is a core part of the game loop.
+    - question: Is this game good for beginners?
+      answer: Yes, the basic buy-and-earn loop is easy to pick up quickly.
+
+- id: blox-fruits
+  slug: blox-fruits
+  title: Blox Fruits
+  creator: Gamer Robot Inc
+  genre: RPG
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 66.1B+ visits"
+  description: Action RPG set across multiple seas where players level up, master combat styles, weapons, and fruits, and fight bosses or other players.
+  objectives: Complete quests, raise your level and mastery, unlock new islands and abilities, and defeat bosses or rival players.
+  gameplay: Players accept level-appropriate quests, group or solo enemies using melee, swords, guns, or fruit powers, and travel between seas as they grow stronger.
+  features:
+    - Multi-sea progression and island exploration
+    - Distinct combat styles, weapons, and fruit abilities
+    - Boss encounters and PvP combat
+    - Stat allocation and mastery grinding
+  tips_and_tricks:
+    - Match your stat points to the damage type you actually use most.
+    - Farm quests near your current level bracket for faster experience gains.
+    - Learn enemy attack patterns before fighting higher-level bosses.
+  beginner_guide: Focus on early quests near your starting island, put stat points into core combat or health stats rather than splitting evenly everywhere, and learn movement basics.
+  advanced_guide: Refine combo spacing, adapt builds for PvE boss farming versus PvP duels, and plan progression smoothly across later seas.
+  strategies:
+    - Keep mobility ready so you can reposition away from heavy boss or player attacks.
+    - Upgrade mastery steadily on reliable tools before chasing rare setups.
+  common_mistakes:
+    - Spreading stat points thin across every category at once.
+    - Fighting bosses far above your level without mobility or healing backup.
+  faqs:
+    - question: Can you play Blox Fruits solo?
+      answer: Yes, many quests and progression steps can be done solo, though bosses and PvP can involve other players.
+    - question: What makes Blox Fruits an RPG?
+      answer: It centers on character leveling, stat builds, skill mastery, gear, and progression across worlds.
+
+- id: adopt-me
+  slug: adopt-me
+  title: Adopt Me!
+  creator: Uplift Games
+  genre: Roleplay
+  difficulty: Beginner
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 45.8B+ visits"
+  description: Popular pet-care and social roleplay game where players adopt pets, raise and trade them, decorate homes, and complete care tasks.
+  objectives: Care for pets to raise their age and value, build and decorate houses, earn currency, and trade fairly with other players.
+  gameplay: Players respond to pet needs like hunger, sleep, and play, explore the town and minigames, customize homes, and use the trading system.
+  features:
+    - Wide variety of collectible and aging pets
+    - Home building and interior decorating
+    - Player-to-player trading system
+    - Seasonal events and minigames
+  tips_and_tricks:
+    - Keep an eye on pet need icons so you can fulfill requests smoothly.
+    - Take your time with trades and double-check every item before confirming.
+    - Join minigames and daily activities for steady currency rewards.
+  beginner_guide: Start by caring for your first pet, visit the main town areas to learn where shops and needs spots are located, and earn currency through normal play.
+  advanced_guide: Learn pet rarity and demand trends before trading, plan larger home builds in stages, and participate in limited-time events.
+  strategies:
+    - Never rush high-value trades; compare fairness calmly before accepting.
+    - Pair pet care tasks with nearby town activities to save time.
+  common_mistakes:
+    - Accepting one-sided trades out of excitement or pressure.
+    - Clicking suspicious external links or fake trade offers outside safe in-game mechanics.
+  faqs:
+    - question: Is Adopt Me! beginner-friendly?
+      answer: Yes, its controls, pet care prompts, and colorful town layout are easy for newcomers to learn.
+    - question: Does Adopt Me! have trading?
+      answer: Yes, trading pets, items, and vehicles with other players is a major feature.
+
+- id: grow-a-garden
+  slug: grow-a-garden
+  title: Grow a Garden
+  creator: The Garden Game
+  genre: Simulator
+  difficulty: Beginner
+  featured_popular: true
+  recent_addition: true
+  player_count: "Not publicly verified"
+  visits_note: "Around 36.1B+ visits"
+  description: Relaxed gardening simulator where players buy seeds, plant and tend crops, harvest produce for profit, and expand their garden.
+  objectives: Purchase seeds, grow crops to harvest, earn money from sales, and expand your garden setup with better plants.
+  gameplay: Players monitor shop restocks, plant seeds in their plot, wait for growth stages, harvest crops, and reinvest earnings into stronger seeds and upgrades.
+  features:
+    - Seed planting, growth, and harvest loop
+    - Shop restock cycles and profit progression
+    - Garden plot expansion and customization
+    - Calm, approachable simulator pace
+  tips_and_tricks:
+    - Check seed stock regularly so you do not miss desirable seeds when they appear.
+    - Reinvest early harvest profits into higher-return crops.
+    - Organize your garden layout so harvesting stays quick and simple.
+  beginner_guide: Buy affordable starter seeds, plant them in an easy-to-reach spot, harvest when ready, and sell to build your first cash reserve.
+  advanced_guide: Time high-value crop cycles around shop restocks and optimize plot space for steady long-term returns.
+  strategies:
+    - Keep a cash cushion so you can buy rare seeds immediately when they restock.
+    - Harvest consistently rather than letting ready crops sit uncollected.
+  common_mistakes:
+    - Spending every coin the second a minor item appears without checking better seed options.
+    - Crowding your garden so picking up harvests becomes awkward.
+  faqs:
+    - question: Is Grow a Garden competitive?
+      answer: No, it is a laid-back simulator focused on growing, harvesting, and building up your garden.
+    - question: Why is player count marked Not publicly verified?
+      answer: Live player counts are dynamic and not verified as a fixed number here.
+
+- id: murder-mystery-2
+  slug: murder-mystery-2
+  title: Murder Mystery 2
+  creator: Nikilis
+  genre: Horror
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 32.8B+ visits"
+  description: Round-based social deduction and survival game where Innocents and the Sheriff try to survive or stop a hidden Murderer.
+  objectives: Survive the round as an Innocent, eliminate the Murderer as the Sheriff, or eliminate the lobby as the Murderer without getting caught.
+  gameplay: Each round assigns secret roles on a map; Innocents hide and evade, the Sheriff uses a gun carefully to stop the Murderer, and the Murderer stalks players with a knife.
+  features:
+    - Secret-role rounds (Innocent, Sheriff, Murderer)
+    - Collectible knives, guns, and effects
+    - Map hazards, hiding spots, and sightlines
+    - Trading community for cosmetics
+  tips_and_tricks:
+    - Listen closely for footsteps and knife audio cues.
+    - As Sheriff, hold your shot until you have a clear line of sight and know who is nearby.
+    - Keep moving between cover instead of camping one corner the whole round.
+  beginner_guide: Learn map layouts and escape routes as an Innocent first, avoid shooting blindly as Sheriff, and observe how other players move.
+  advanced_guide: Read player movement habits, bait shots or angles carefully, and master timing on tight maps.
+  strategies:
+    - Do not stand directly in front of the Sheriff when playing as Innocent.
+    - Use map verticality and doorways to break line of sight when hunted.
+  common_mistakes:
+    - Panicking and firing the Sheriff gun randomly, risking hitting an Innocent or missing and exposing yourself.
+    - Standing still in open hallways.
+  faqs:
+    - question: How do you win as an Innocent?
+      answer: Stay alive until the round timer runs out or the Sheriff eliminates the Murderer.
+    - question: Are weapons in Murder Mystery 2 cosmetic or gameplay-changing?
+      answer: Most unlocked knives and guns are cosmetic collectibles, while core role mechanics stay consistent.
+
+- id: 99-nights-in-the-forest
+  slug: 99-nights-in-the-forest
+  title: 99 Nights in the Forest
+  creator: Grandma's Favourite Games
+  genre: Survival
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: true
+  player_count: "Not publicly verified"
+  visits_note: "Around 31.0B+ visits"
+  description: Wilderness survival game where players gather resources, keep a campfire burning, craft defenses, and endure dangerous nights in a forest.
+  objectives: Survive escalating nights in the forest, maintain your camp and fire, gather supplies, and complete objectives like rescues or exploration.
+  gameplay: Players forage during daytime, manage light and camp defenses as night falls, fight or evade forest threats, and coordinate with teammates to stay alive.
+  features:
+    - Day-and-night survival pressure
+    - Campfire maintenance and crafting
+    - Forest exploration and threat encounters
+    - Solo or co-op survival play
+  tips_and_tricks:
+    - Gather wood and essential supplies before nightfall makes visibility and movement riskier.
+    - Keep your camp organized and lit so you have a safe anchor point.
+    - Communicate with teammates when splitting up to scavenge.
+  beginner_guide: Prioritize basic gathering and camp survival in your first few nights, stay near light sources when danger rises, and avoid wandering deep into unknown areas unprepared.
+  advanced_guide: Streamline daytime resource routes, coordinate role tasks with your squad, and prepare defenses ahead of tougher nights.
+  strategies:
+    - Never wait until pitch dark to look for fuel or basic shelter supplies.
+    - Retreat to safety early if a fight or chase starts turning against you.
+  common_mistakes:
+    - Staying far from camp late into the evening without light or healing.
+    - Overcommitting to risky fights without backup supplies.
+  faqs:
+    - question: Can you play 99 Nights in the Forest with friends?
+      answer: Yes, playing with a group helps divide gathering, defense, and exploration tasks.
+    - question: What genre is 99 Nights in the Forest?
+      answer: It is a Survival game centered on resource gathering, camp endurance, and night survival.
+
+- id: tower-of-hell
+  slug: tower-of-hell
+  title: Tower of Hell
+  creator: YXceptional Studios
+  genre: Obby
+  difficulty: Hard
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 29.6B+ visits"
+  description: Fast-paced obstacle course (obby) tower with stacked stages, no checkpoints, and a timer that keeps every climb tense.
+  objectives: Climb from the bottom of the tower to the top before the timer expires without falling all the way back down.
+  gameplay: Players jump across moving parts, thin ledges, and tricky obstacles across multiple stacked sections while mutators can alter gravity, speed, or jump rules.
+  features:
+    - Stacked obstacle stages with no checkpoints
+    - Timer-driven climbs and active mutators
+    - High-skill platforming and camera control
+    - Fast round resets
+  tips_and_tricks:
+    - Adjust your camera angle so you can clearly see jump distance and landing spots.
+    - Take a split-second pause before tough jumps instead of rushing into a fall.
+    - Pay attention to active mutators, which can change how jumps feel.
+  beginner_guide: Expect to fall frequently at first—use early climbs to practice steady jumps, camera control, and patience on narrow platforms.
+  advanced_guide: Link clean jumps together smoothly, adapt quickly to speed or gravity modifiers, and practice tricky stage patterns consistently.
+  strategies:
+    - Consistency beats reckless speed when there are no checkpoints.
+    - Reset your rhythm after a fall instead of tilting and rushing jumps.
+  common_mistakes:
+    - Rushing difficult jumps out of frustration after falling.
+    - Keeping a poor camera angle that hides the platform edge.
+  faqs:
+    - question: Does Tower of Hell have checkpoints?
+      answer: No, falling from higher stages sends you back down, which makes precision and patience essential.
+    - question: Is Tower of Hell good for beginners?
+      answer: Beginners can play, though the lack of checkpoints makes its overall difficulty Hard.
+
+- id: the-strongest-battlegrounds
+  slug: the-strongest-battlegrounds
+  title: The Strongest Battlegrounds
+  creator: Yielding Arts
+  genre: Fighting
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 19.8B+ visits"
+  description: Arena fighting game focused on character move sets, melee combos, dashing, blocking, and reactive duels.
+  objectives: Defeat opponents in arena combat, master character skills and timing, and build consistency in fights.
+  gameplay: Players use basic punches, dashes, blocks, and special moves to pressure rivals, punish openings, and manage cooldowns in fast close-range fights.
+  features:
+    - Character-based move sets and special abilities
+    - Dash, block, and combo-driven arena combat
+    - Fast-paced multiplayer brawls
+    - High skill ceiling for timing and spacing
+  tips_and_tricks:
+    - Watch opponent cooldowns and openings instead of mashing attacks blindly.
+    - Use dash and movement to control spacing in crowded fights.
+    - Practice one character's core moves in calm moments before jumping into heavy brawls.
+  beginner_guide: Start with a straightforward move set, learn how to block and dash out of pressure, and focus on landing clean basic strings.
+  advanced_guide: Read baiting habits, manage stamina and cooldown windows carefully, and adapt to third-party interruptions in chaotic arenas.
+  strategies:
+    - Do not stay locked in one spot when multiple players are fighting nearby.
+    - Punish missed heavy moves rather than trading blows at a disadvantage.
+  common_mistakes:
+    - Button-mashing with abilities on cooldown and zero defensive awareness.
+    - Ignoring surroundings in multi-player arena skirmishes.
+  faqs:
+    - question: Is The Strongest Battlegrounds a Fighting game?
+      answer: Yes, it centers on arena combat, move sets, combos, and player-versus-player fights.
+    - question: Should beginners practice before fighting crowds?
+      answer: Yes, learning basic movement and one character's moves first makes fights much easier to read.
+
+- id: rivals
+  slug: rivals
+  title: RIVALS
+  creator: Nosniy Games
+  genre: FPS
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: true
+  player_count: "Not publicly verified"
+  visits_note: "Around 19.8B+ visits"
+  description: Competitive first-person shooter featuring fast round-based duels and team matches with varied weapons and loadouts.
+  objectives: Win rounds by eliminating rival players through smart aiming, movement, and loadout choices.
+  gameplay: Players compete in first-person arenas using guns, utility items, and tactical positioning across short, intense rounds.
+  features:
+    - First-person shooter combat and arena maps
+    - Customizable loadouts and weapon playstyles
+    - Round-based competitive matches
+    - Aim, movement, and utility interplay
+  tips_and_tricks:
+    - Lower overly high mouse or touch sensitivity if your aim feels shaky.
+    - Keep crosshair placement near head or chest level around corners.
+    - Use cover and movement rather than standing still in open lanes.
+  beginner_guide: Test weapons to find a loadout that matches your comfort range, practice smooth aiming, and stick near cover when peeking angles.
+  advanced_guide: Counter opponent loadouts, time utility usage well, and combine movement with disciplined recoil and aim control.
+  strategies:
+    - Peak angles with intention and fall back to heal or reload when pressured.
+    - Adapt weapon choices to match map sightlines and close-versus-long range fights.
+  common_mistakes:
+    - Reloading out in the open in front of an active enemy.
+    - Playing with sensitivity too high to track targets smoothly.
+  faqs:
+    - question: What genre is RIVALS?
+      answer: It is an FPS (first-person shooter) focused on gunplay, aiming, movement, and round matches.
+    - question: What helps improve first in RIVALS?
+      answer: Comfortable sensitivity, steady crosshair placement, and using cover consistently.
+
+- id: meepcity
+  slug: meepcity
+  title: MeepCity
+  creator: alexnewtron
+  genre: Roleplay
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 16.3B+ visits"
+  description: Long-running social hangout and roleplay game where players customize homes, raise Meep pets, and chat in shared spaces.
+  objectives: Decorate your home, care for and customize Meeps, and socialize with other players in public spaces and parties.
+  gameplay: Players visit social plazas, decorate personal houses, collect items, and hang out with friends in a casual community environment.
+  features:
+    - Customizable homes and furniture
+    - Meep companions and social hangouts
+    - Casual avatar and space expression
+    - Low-stress community play
+  tips_and_tricks:
+    - Explore different rooms and plazas to see how other players style their spaces.
+    - Keep your home layout clear so visitors can move around easily.
+    - Play in friendly group sessions for the best social experience.
+  beginner_guide: Walk through the main hangout areas, try decorating a simple room, and get familiar with menus at a relaxed pace.
+  advanced_guide: Design detailed themed rooms and host organized social hangouts with friends.
+  strategies:
+    - Plan room themes before placing lots of furniture so spaces feel cohesive.
+    - Keep social interactions friendly and clear.
+  common_mistakes:
+    - Cluttering small rooms so movement feels cramped.
+    - Expecting intense competitive combat in a social hangout game.
+  faqs:
+    - question: Is MeepCity suitable for beginners?
+      answer: Yes, it is a casual social roleplay game with straightforward controls.
+    - question: Why is the live player count Not publicly verified?
+      answer: Concurrent player counts fluctuate continuously and are not listed as a verified static figure here.
+
+- id: piggy
+  slug: piggy
+  title: Piggy
+  creator: Piggy Dev Team
+  genre: Horror
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 14.5B+ visits"
+  description: Story-driven and round-based survival horror game where players solve puzzles, unlock doors, and escape Piggy across themed maps.
+  objectives: Find keys and items, unlock escape routes, solve map puzzles, and survive until the exit opens—or catch survivors as Piggy.
+  gameplay: Survivors search rooms for colored keys, wrenches, and puzzle pieces while avoiding Piggy and traps; the Piggy player patrols routes and cuts off escape paths.
+  features:
+    - Puzzle-and-key escape objectives
+    - Survivor versus Piggy asymmetric rounds
+    - Story chapters and varied map layouts
+    - Traps and sound cues
+  tips_and_tricks:
+    - Remember where you spot locked doors or item slots so you can return quickly.
+    - Watch out for traps placed near key items and escape exits.
+    - As Piggy, check high-traffic hallways and items that survivors still need.
+  beginner_guide: Pay attention to item names and matching locks, stay quiet and alert around corners, and follow teammates who already know the map.
+  advanced_guide: Memorize spawn locations and fastest escape routes, coordinate item handoffs with teammates, and set smart traps as Piggy.
+  strategies:
+    - Unlock secondary paths or traps early so you are not scrambling in the final seconds.
+    - Do not linger near an open exit if Piggy is closing in—time your escape cleanly.
+  common_mistakes:
+    - Forgetting where a needed key was dropped or used.
+    - Rushing straight into trapped doorways without checking the floor.
+  faqs:
+    - question: Does Piggy involve puzzles as well as running?
+      answer: Yes, finding items, matching locks, and solving map tasks are key to escaping.
+    - question: Can players play as Piggy?
+      answer: Yes, selected or voted rounds put a player in the role of hunting survivors.
+
+- id: steal-an-egg
+  slug: steal-an-egg
+  title: Steal An Egg
+  creator: and Collect Rare Pets
+  genre: Tycoon
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: true
+  player_count: "Not publicly verified"
+  visits_note: "Around 13.2B+ visits"
+  description: Egg-collecting and base-progression tycoon game where players build up rewards, hatch or collect eggs, and protect or raid targets.
+  objectives: Collect and grow rare eggs and pets, build up base progression, and protect your collection from rival players.
+  gameplay: Players gather resources or eggs, upgrade their base setup, and balance defending their own progress with opportunistic moves against others.
+  features:
+    - Egg and pet collection progression
+    - Base building and upgrade loop
+    - Competitive multiplayer stealing mechanics
+    - Accessible entry loop
+  tips_and_tricks:
+    - Keep an eye on your base before heading out to grab targets.
+    - Upgrade core income and protection steadily rather than taking wild risks early.
+    - Collect rewards consistently so your progress compounds.
+  beginner_guide: Learn how your base earns and stores eggs first, test safe collection loops, and get comfortable with base defenses.
+  advanced_guide: Time raids carefully, protect high-value eggs, and optimize upgrade order for faster progression.
+  strategies:
+    - Protect rare eggs first and avoid leaving valuable items exposed.
+    - Pace upgrades so you stay resilient against rival attempts.
+  common_mistakes:
+    - Leaving rare eggs unprotected while chasing extra targets.
+    - Ignoring base upgrades until after losing progress.
+  faqs:
+    - question: What genre is Steal An Egg?
+      answer: It fits the Tycoon genre with base progression, collection loops, and competitive base play.
+    - question: Is it beginner-friendly?
+      answer: Yes, its core collection and upgrade loop is straightforward to learn.
+
+- id: bedwars
+  slug: bedwars
+  title: BedWars
+  creator: Easy.gg
+  genre: Teamwork
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 11.9B+ visits"
+  description: Team-based island battle game where squads protect their bed, gather resources, bridge to other islands, and eliminate rival teams.
+  objectives: Defend your team's bed so teammates can respawn, break enemy beds, and eliminate all opposing players to win the match.
+  gameplay: Players collect generators, buy blocks, swords, bows, and kits, build bridges across the void, and coordinate attacks and defenses with teammates.
+  features:
+    - Bed protection and respawn mechanics
+    - Team coordination, bridging, and PvP combat
+    - Distinct kits and shop upgrades
+    - Solo, duo, and squad match formats
+  tips_and_tricks:
+    - Cover your bed early so a single rush does not wipe your team out immediately.
+    - Share resources and roles with teammates—one player can bridge while another guards or rushes.
+    - Watch bridges carefully when crossing gaps so you do not get knocked into the void.
+  beginner_guide: Start by helping build basic bed defense, gathering resources safely, and practicing short bridges before taking on aggressive solo pushes.
+  advanced_guide: Coordinate fast rushes, manage team economy and upgrades, and combine movement, block placement, and kit strengths in fights.
+  strategies:
+    - Never leave your bed completely undefended in mid-to-late game if enemies have bridging tools.
+    - Group up for key pushes instead of trickling in one by one.
+  common_mistakes:
+    - Bridging straight toward an enemy base with zero bed protection at home.
+    - Fighting over cliffs without blocks to recover if knocked back.
+  faqs:
+    - question: Why is protecting the bed so important in BedWars?
+      answer: As long as your bed is intact, your team can respawn; once broken, eliminations become permanent for that round.
+    - question: Is teamwork important in BedWars?
+      answer: Yes, coordinating defense, bridging, and attacks makes matches much smoother.
+
+- id: dress-to-impress
+  slug: dress-to-impress
+  title: Dress To Impress
+  creator: Dress To Impress Group
+  genre: Roleplay
+  difficulty: Beginner
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 11.5B+ visits"
+  description: Fashion styling and runway competition game where players create themed outfits under a timer and vote on looks.
+  objectives: Interpret each round's theme, assemble a cohesive outfit before time runs out, walk the runway, and score well with votes.
+  gameplay: Players browse clothing racks, hairstyles, makeup, and accessories within a countdown timer, then present their look on the runway while rating other players.
+  features:
+    - Timed outfit creation and runway showcases
+    - Wide wardrobe, hair, and styling options
+    - Theme-based rounds and player voting
+    - Fast, creative social loops
+  tips_and_tricks:
+    - Read the round theme immediately and plan a clear color or style idea before grabbing pieces.
+    - Keep a mental map of where key tops, bottoms, shoes, and accessories sit so you do not waste clock time.
+    - Finish a complete, clean outfit rather than leaving half-done pieces when the timer hits zero.
+  beginner_guide: Focus on matching the theme clearly, pick a cohesive color palette, and practice finishing outfits comfortably within the timer.
+  advanced_guide: Layer accessories, hair, and details creatively while staying unmistakable to the theme, and pace your dressing workflow under tight timers.
+  strategies:
+    - Prioritize silhouette and theme clarity over random extra items that clash.
+    - Vote fairly and thoughtfully so the lobby stays engaging.
+  common_mistakes:
+    - Spending too long on one tiny detail and running out of time with an unfinished outfit.
+    - Ignoring the round theme completely.
+  faqs:
+    - question: How long do players have to make an outfit?
+      answer: Each round gives a countdown timer to pick and style your look before the runway walk.
+    - question: Is Dress To Impress easy for beginners to try?
+      answer: Yes, the styling interface is intuitive and easy to jump right into.
+
+- id: royale-high
+  slug: royale-high
+  title: Royale High
+  creator: callmehbob
+  genre: Roleplay
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 10.5B+ visits"
+  description: Fantasy school and realm roleplay game featuring detailed realms, classes, outfit customization, quests, and community events.
+  objectives: Explore realms, participate in classes and activities, customize characters, and collect outfits or items at your own pace.
+  gameplay: Players travel between fantasy campuses and realms, dress up characters, take part in minigames or roleplay, and decorate dorms or spaces.
+  features:
+    - Fantasy realms and themed environments
+    - Deep outfit and character customization
+    - Roleplay, classes, and seasonal updates
+    - Creative community expression
+  tips_and_tricks:
+    - Save favorite outfit presets so you can switch looks quickly for different realms or events.
+    - Take time exploring each realm's layout and activities instead of rushing.
+    - Join seasonal events to experience new themes and items.
+  beginner_guide: Start by exploring the main campus or realm hub, try out outfit customization, and get familiar with how menus and teleportation work.
+  advanced_guide: Craft detailed multi-piece outfits, combine styles for themed roleplay, and plan event activities efficiently.
+  strategies:
+    - Keep a few versatile outfits ready for quick roleplay or event shifts.
+    - Explore menus calmly so you know where customization and realm travel live.
+  common_mistakes:
+    - Feeling overwhelmed by lots of customization options at once—start simple and build up.
+    - Missing event mechanics because you stayed in only one area.
+  faqs:
+    - question: What is the main focus of Royale High?
+      answer: Fantasy roleplay, character and outfit customization, realm exploration, and community events.
+    - question: Can beginners enjoy Royale High?
+      answer: Yes, it is welcoming to newcomers who enjoy creative and social roleplay.
