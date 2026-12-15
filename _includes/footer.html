@@ -1,0 +1,42 @@
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-badge" aria-hidden="true">RGH</span>
+        <span class="brand-text">{{ site.title }}</span>
+      </a>
+      <p class="footer-desc">
+        {{ site.description }} Player counts are marked as Not publicly verified whenever a live figure is not verified in the dataset.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Pages</h2>
+      <ul class="footer-links">
+        {% for item in site.data.navigation.footer_explore %}
+          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col footer-genres">
+      <h2 class="footer-heading">Genres</h2>
+      <ul class="footer-links footer-genre-list">
+        {% for genre in site.data.navigation.footer_genres %}
+          <li>
+            <a href="{{ '/games-directory/' | relative_url }}?genre={{ genre.genre | url_encode }}">
+              {{ genre.title }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. Built for free hosting on GitHub Pages with Jekyll.</p>
+      <p class="footer-note">Community fan hub; not affiliated with or endorsed by Roblox Corporation.</p>
+    </div>
+  </div>
+</footer>
