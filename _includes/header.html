@@ -1,0 +1,41 @@
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} Home">
+      <span class="brand-badge" aria-hidden="true">RGH</span>
+      <span class="brand-text">{{ site.title }}</span>
+    </a>
+
+    <button
+      type="button"
+      class="nav-toggle"
+      aria-controls="primary-nav"
+      aria-expanded="false"
+      aria-label="Toggle navigation menu"
+    >
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+    </button>
+
+    <nav id="primary-nav" class="site-nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        {% for item in site.data.navigation.header_nav %}
+          {% assign item_url = item.url | relative_url %}
+          {% assign is_active = false %}
+          {% if item.url == '/' and page.url == '/' %}
+            {% assign is_active = true %}
+          {% elsif item.url != '/' and page.url contains item.url %}
+            {% assign is_active = true %}
+          {% endif %}
+          <li class="nav-item">
+            <a
+              class="nav-link{% if is_active %} is-active{% endif %}"
+              href="{{ item_url }}"
+              {% if is_active %}aria-current="page"{% endif %}
+            >
+              {{ item.title }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
