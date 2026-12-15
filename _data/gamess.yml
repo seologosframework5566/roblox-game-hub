@@ -1,0 +1,575 @@
+- id: bee-swarm-simulator
+  slug: bee-swarm-simulator
+  title: Bee Swarm Simulator
+  creator: Onett
+  genre: Simulator
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Resource-gathering simulator where players grow a swarm of bees, collect pollen from flower fields, convert it into honey, and complete bear quests.
+  objectives: Hatch and level up bees, gather pollen and convert honey efficiently, complete quests, and unlock higher-tier zones and gear.
+  gameplay: Players move across flower fields to collect pollen with sprinklers, bees, and tokens, return to their hive to convert honey, and upgrade equipment and hives.
+  features:
+    - Diverse bee types and hive progression
+    - Flower fields, sprinklers, and token mechanics
+    - Quest lines and zone exploration
+    - Deep long-term simulator optimization
+  tips_and_tricks:
+    - Pick up token drops in fields—they often trigger boosts, abilities, or extra pollen.
+    - Convert pollen to honey before your backpack fills completely so you keep earning smoothly.
+    - Complete bear quests regularly for steady progression and rewards.
+  beginner_guide: Start in beginner fields near your hive, learn how converting honey works, and add new bees steadily as you earn honey.
+  advanced_guide: Optimize hive composition, time field boosts and conversions cleanly, and plan gear upgrades around quest rewards.
+  strategies:
+    - Balance backpack capacity with conversion speed so you spend less time walking back empty-handed.
+    - Pay attention to field danger levels and gear requirements before entering tough zones.
+  common_mistakes:
+    - Ignoring field tokens and missing helpful buffs or abilities.
+    - Entering higher-level fields before upgrading basic tools and defenses.
+  faqs:
+    - question: Why is Bee Swarm Simulator considered deeper than a basic clicker?
+      answer: Bee types, field tokens, quest chains, gear upgrades, and conversion timing add layers of planning.
+    - question: Why are player count and visits marked Not publicly verified?
+      answer: Exact figures are not verified as a static number in this dataset.
+
+- id: doors
+  slug: doors
+  title: DOORS
+  creator: LSPLASH
+  genre: Horror
+  difficulty: Intermediate
+  featured_popular: true
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 9.2B+ visits"
+  description: Room-by-room horror exploration game where players open numbered hotel or facility doors, solve puzzles, and survive distinct entities.
+  objectives: Advance through numbered rooms toward the exit while recognizing entity cues, managing resources, and surviving hazards.
+  gameplay: Players open doors one by one, loot drawers and chests for light sources, keys, and items, solve room puzzles, and react quickly to audio and visual entity warnings.
+  features:
+    - Distinct entities with specific counterplay rules
+    - Room-by-room exploration and puzzles
+    - Flashlight, lighter, and utility item management
+    - Tense sound and visual cues
+  tips_and_tricks:
+    - Listen carefully to sound cues before rushing through a newly opened door.
+    - Conserve light sources when rooms are bright enough to see clearly.
+    - Check drawers and tables for keys, lockpicks, or helpful items before moving on.
+  beginner_guide: Take your time opening doors, learn how hiding spots work, and pay attention to how each entity warns you before attacking.
+  advanced_guide: Master exact counterplay for every entity, speed up key and puzzle rooms safely, and manage items efficiently for late-game rooms.
+  strategies:
+    - Never open the next door blindly when low on health or without checking your surroundings.
+    - Stay calm and follow the specific survival rule for the entity in front of you.
+  common_mistakes:
+    - Sprinting through rooms and ignoring audio warnings.
+    - Wasting battery or fuel unnecessarily in well-lit rooms.
+  faqs:
+    - question: Is DOORS a Horror game?
+      answer: Yes, it centers on tense atmosphere, room hazards, puzzles, and surviving dangerous entities.
+    - question: Can beginners learn DOORS over time?
+      answer: Yes, learning each entity's cue and counterplay makes runs much more manageable.
+
+- id: pet-simulator-99
+  slug: pet-simulator-99
+  title: Pet Simulator 99
+  creator: BIG Games
+  genre: Simulator
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Pet-collecting and farming simulator where players hatch pets, break coins and chests, unlock new areas, and upgrade their team.
+  objectives: Hatch stronger pets, farm currencies in unlocked zones, progress through areas, and build up upgrades and enchantments.
+  gameplay: Players send pets to break breakables in zones, collect coins and gems, hatch eggs for stronger pets, and advance through stages.
+  features:
+    - Pet hatching and team progression
+    - Zone-to-zone farming and breakables
+    - Upgrades, boosts, and enchantments
+    - Fast visual feedback and progression
+  tips_and_tricks:
+    - Equip your strongest pets and keep them active in the best zone you can handle comfortably.
+    - Check upgrades regularly so your farming speed scales with new areas.
+    - Use boosts intentionally when farming higher-value zones.
+  beginner_guide: Start in the first zone, hatch early pets to boost break speed, and unlock new areas as your currency builds up.
+  advanced_guide: Tune pet teams, enchant setups, and zone farming routes for consistent long-term progression.
+  strategies:
+    - Move into stronger zones once your team clears them smoothly rather than stalling in low zones.
+    - Keep inventory and upgrades tidy so progression stays steady.
+  common_mistakes:
+    - Leaving weak pets equipped when stronger ones are sitting unused.
+    - Wasting boosts when not actively farming.
+  faqs:
+    - question: Is Pet Simulator 99 beginner-friendly?
+      answer: Yes, hatching pets and breaking coins to unlock zones is easy to grasp right away.
+    - question: Why is player count marked Not publicly verified?
+      answer: Live player counts change constantly and are not verified as a fixed number here.
+
+- id: blade-ball
+  slug: blade-ball
+  title: Blade Ball
+  creator: Blade Ball
+  genre: Fighting
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: High-speed arena deflection game where a target-locking ball speeds up as players deflect it back toward rivals using timing and abilities.
+  objectives: Deflect incoming balls away from yourself, outlast other players in the arena, and use abilities smartly to win rounds.
+  gameplay: Players watch the ball's lock indicator and speed, time their block/deflect press to send it toward another target, and activate abilities to survive faster exchanges.
+  features:
+    - High-speed ball deflection combat
+    - Abilities and cooldown timing
+    - Free-for-all and team round modes
+    - Reflex and prediction gameplay
+  tips_and_tricks:
+    - Watch the ball's distance and speed rather than guessing blindly—it speeds up after deflections.
+    - Do not spam deflect early; wait for the timing window as it closes in.
+    - Save defensive or mobility abilities for moments when the ball accelerates sharply.
+  beginner_guide: Focus on timing basic deflections first, watch which player the ball targets next, and stay mobile in the arena.
+  advanced_guide: Master high-speed redirection timing, read opponent ability cooldowns, and control positioning in final showdowns.
+  strategies:
+    - Stay aware of who is nearby so you can aim deflections away from teammates or toward exposed rivals.
+    - Keep composure during fast volleys—panic clicking often causes mistimed blocks.
+  common_mistakes:
+    - Spam-clicking deflect out of nervousness and getting caught on cooldown.
+    - Losing track of the ball when it locks onto you from across the arena.
+  faqs:
+    - question: What genre is Blade Ball listed under?
+      answer: It is listed under Fighting for its direct player-versus-player arena combat and timing mechanics.
+    - question: What is the most important skill in Blade Ball?
+      answer: Calm, accurate timing on deflections paired with smart ability use.
+
+- id: arsenal
+  slug: arsenal
+  title: Arsenal
+  creator: ROLVe Community
+  genre: FPS
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Fast-paced first-person shooter where eliminations cycle you through different weapons until a player or team reaches the final weapon.
+  objectives: Score eliminations to cycle through your weapon progression and finish the match ahead of rivals.
+  gameplay: Players spawn into compact maps with fast movement, swap weapons automatically or via progression rules on eliminations, and adapt to varied gun types.
+  features:
+    - Fast-paced FPS movement and gunplay
+    - Weapon progression and varied firearms
+    - Compact maps with close and mid-range sightlines
+    - Solo, team, and mode variations
+  tips_and_tricks:
+    - Keep moving—standing still in fast arena shooters makes you an easy target.
+    - Adapt quickly when weapon progression hands you a different gun type.
+    - Use cover and map routes to flank rather than charging straight down main lanes.
+  beginner_guide: Practice basic movement and aiming on familiar maps, learn which guns suit close quarters versus medium range, and stay near cover.
+  advanced_guide: Maintain high movement accuracy, learn map spawn flow and flanking routes, and stay consistent with tricky weapons.
+  strategies:
+    - Play to the strengths of whatever weapon you currently hold instead of forcing bad ranges.
+    - Disengage and reposition when low on health instead of taking an even trade.
+  common_mistakes:
+    - Running in a straight line into active sightlines.
+    - Freezing up when a round gives you an unfamiliar weapon.
+  faqs:
+    - question: Is Arsenal an FPS?
+      answer: Yes, it is a first-person shooter focused on aiming, movement, and fast-paced matches.
+    - question: Why is player count marked Not publicly verified?
+      answer: Live player counts fluctuate dynamically and are not verified as a single static number here.
+
+- id: evade
+  slug: evade
+  title: Evade
+  creator: Hexagon Development Community
+  genre: Survival
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Fast movement-heavy survival game where players outrun relentless threats, revive downed teammates, and survive rounds across maps.
+  objectives: Stay alive as threats chase players, help revive teammates when safe, and outlast the round timer.
+  gameplay: Players use speed, jumping, and movement mechanics to evade hazards and chasers across varied maps while timing revives carefully.
+  features:
+    - High-speed movement and evasion gameplay
+    - Teammate revive mechanics
+    - Varied maps and round hazards
+    - Fast-paced survival rounds
+  tips_and_tricks:
+    - Keep momentum and watch your stamina or movement flow so you do not get cornered.
+    - Clear space before attempting a revive so you do not get caught while helping a teammate.
+    - Learn map loops and jump spots to break chases cleanly.
+  beginner_guide: Focus on staying alive and learning map routes first before attempting risky revives in crowded spots.
+  advanced_guide: Chain clean movement and jump shortcuts, read chaser paths early, and pull off safe team saves.
+  strategies:
+    - Never stop moving in open areas when a threat is nearby.
+    - Plan escape routes ahead of time rather than backing into dead ends.
+  common_mistakes:
+    - Backing into corners or dead ends during a chase.
+    - Attempting a revive right in front of an active threat.
+  faqs:
+    - question: Is Evade a Survival game?
+      answer: Yes, outlasting threats and surviving round hazards with teammates is the core loop.
+    - question: What helps most in Evade?
+      answer: Map familiarity, smooth movement, and knowing when to run versus revive.
+
+- id: tower-defense-simulator
+  slug: tower-defense-simulator
+  title: Tower Defense Simulator
+  creator: Paradoxum Games
+  genre: Strategy
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Tactical tower defense strategy game where players place and upgrade towers along paths to stop waves of enemies and bosses.
+  objectives: Prevent enemies from reaching the end of the path, manage cash and upgrades across waves, and defeat bosses to win the match.
+  gameplay: Players deploy towers at strategic spots, upgrade damage, range, or support capabilities, and coordinate defenses solo or with teammates.
+  features:
+    - Strategic tower placement and wave upgrades
+    - Varied enemy types, resistances, and bosses
+    - Solo and multiplayer squad play
+    - Economy and upgrade-order planning
+  tips_and_tricks:
+    - Place early towers where they cover multiple turns or high-value stretches of the path.
+    - Upgrade strong towers rather than spamming too many un-upgraded units early.
+    - Watch for enemy types that require specific coverage or support.
+  beginner_guide: Start on an easier mode, learn how cash generation and tower upgrades work, and place towers with good sightlines along the track.
+  advanced_guide: Optimize early-game economy, time farm or support towers cleanly, and coordinate team loadouts for harder modes and bosses.
+  strategies:
+    - Balance early wave defense with steady economy growth so you can afford key upgrades on time.
+    - Check tower range and targeting settings so units focus the right threats.
+  common_mistakes:
+    - Spending cash on weak extra towers instead of upgrading core defenses.
+    - Ignoring enemy types that counter your current setup.
+  faqs:
+    - question: What genre is Tower Defense Simulator?
+      answer: It is listed under Strategy because success depends on placement, economy management, and wave planning.
+    - question: Can you play with friends?
+      answer: Yes, teaming up with other players is supported alongside solo play.
+
+- id: natural-disaster-survival
+  slug: natural-disaster-survival
+  title: Natural Disaster Survival
+  creator: Stickmasterluke
+  genre: Survival
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 4.1B+ visits"
+  description: Classic survival game where unpredictable disasters strike an island map and players must read the warning and adapt quickly to stay alive.
+  objectives: Survive each disaster round until the timer finishes and keep your character alive across maps.
+  gameplay: Players check the disaster alert, move to safer terrain or shelter on the island, and react to environmental hazards like storms, earthquakes, volcanoes, or floods.
+  features:
+    - Variety of island disasters and hazards
+    - Fast round-to-round survival loops
+    - Simple, immediate rules
+    - Classic Roblox multiplayer fun
+  tips_and_tricks:
+    - Read the disaster warning as soon as it appears so you have extra seconds to position yourself.
+    - Avoid tall, unstable structures during high winds or earthquakes when safer ground is reachable.
+    - Move to higher ground when rising water or flood threats appear.
+  beginner_guide: Watch the disaster announcement at the start of each round, pick a sensible spot on the map, and stay alert to changing hazards.
+  advanced_guide: Read island terrain quickly for every disaster type and position yourself early without panicking in crowds.
+  strategies:
+    - Match your position to the specific disaster rather than hiding in the same spot every round.
+    - Keep a clear exit path in case structures collapse or hazards shift.
+  common_mistakes:
+    - Missing the disaster alert and staying put in a bad spot.
+    - Standing near collapsing walls or edges when safer space is close by.
+  faqs:
+    - question: Is Natural Disaster Survival good for beginners?
+      answer: Yes, its rules are easy to understand immediately and each round is quick.
+    - question: Why is live player count marked Not publicly verified?
+      answer: Live player counts vary constantly and are not verified as a single static figure here.
+
+- id: build-a-boat-for-treasure
+  slug: build-a-boat-for-treasure
+  title: Build A Boat For Treasure
+  creator: Chillz Studios
+  genre: Adventure
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 4.5B+ visits"
+  description: Creative building and river-run adventure where players construct vehicles or boats, navigate obstacle stages, and reach the treasure end.
+  objectives: Build a craft capable of surviving river stages, pass through obstacles toward the finish, and collect gold and blocks to expand builds.
+  gameplay: Players place blocks, seats, thrusters, wheels, and tools in their build area, launch down stages filled with hazards, and earn gold based on distance and stage progress.
+  features:
+    - Block-based vehicle and contraption building
+    - Stage-based river obstacle runs
+    - Gold and part unlocking loop
+    - Creative engineering and problem solving
+  tips_and_tricks:
+    - Test simple, sturdy designs first before adding complex gadgets that can break or tip.
+    - Keep your pilot seat protected and balanced so minor bumps do not flip your craft.
+    - Save gold for useful functional parts that help you clear tough stages reliably.
+  beginner_guide: Build a basic floatable raft with a seat and simple propulsion, run a few stages to earn gold, and learn how stage hazards behave.
+  advanced_guide: Engineer balanced, durable builds with smart weight distribution and controls tailored to tricky obstacle stages.
+  strategies:
+    - Reliability across stages often earns more steady progress than fragile over-engineered contraptions.
+    - Adjust center of mass and thruster placement if your build flips easily.
+  common_mistakes:
+    - Making a build too top-heavy or fragile for early obstacle stages.
+    - Leaving the seat exposed where small hits knock you out.
+  faqs:
+    - question: What genre is Build A Boat For Treasure listed under?
+      answer: It is listed under Adventure for its stage-by-stage obstacle journeys and exploration toward treasure.
+    - question: Do you have to build a boat specifically?
+      answer: Boats work well, though creative players also build planes, cars, or custom contraptions.
+
+- id: work-at-a-pizza-place
+  slug: work-at-a-pizza-place
+  title: Work at a Pizza Place
+  creator: Dued1
+  genre: Teamwork
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 3.9B+ visits"
+  description: Cooperative restaurant roleplay and job game where players team up to take orders, prepare pizzas, box them, deliver them, and manage shifts.
+  objectives: Keep pizza orders moving smoothly from prep to delivery, earn money from shifts, and upgrade or customize your home and roleplay experience.
+  gameplay: Players pick roles—such as Cashier, Cook, Boxed/Topping prep, Delivery, or Manager—and work together to fulfill customer orders efficiently.
+  features:
+    - Clear cooperative restaurant roles
+    - Order prep, baking, boxing, and delivery loop
+    - Home customization and social play
+    - Beginner-friendly teamwork mechanics
+  tips_and_tricks:
+    - Switch to a role that needs help if a station gets backed up with orders.
+    - Double-check order details before boxing or delivering so customers get the right pizza.
+    - Keep delivery routes smooth and watch for traffic or obstacles.
+  beginner_guide: Try a straightforward role like boxing or delivery first, watch how orders move down the line, and earn cash at your own pace.
+  advanced_guide: Help bottlenecks across stations smoothly, coordinate busy rushes with teammates, and optimize delivery routes.
+  strategies:
+    - Smooth teamwork across stations beats everyone crowding a single job.
+    - Stay patient during busy rushes and keep orders accurate.
+  common_mistakes:
+    - Leaving orders sitting unfinished while switching roles mid-task.
+    - Ignoring a backed-up station when another role is already well-staffed.
+  faqs:
+    - question: Is Work at a Pizza Place good for beginners?
+      answer: Yes, each job has a clear purpose and is easy to learn without prior experience.
+    - question: Why is it under the Teamwork genre?
+      answer: Players coordinate roles to prepare, pack, and deliver orders together.
+
+- id: super-fun-obby
+  slug: super-fun-obby
+  title: Super Fun Obby
+  creator: Classic Obby Creators
+  genre: Obby
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Accessible obstacle course game featuring colorful jumping stages, checkpoints, and straightforward platforming challenges.
+  objectives: Clear obstacle stages one by one, reach checkpoints to save progress, and complete the course.
+  gameplay: Players jump across platforms, ramps, and light hazards while using checkpoints to recover quickly from falls.
+  features:
+    - Checkpoint-based obstacle stages
+    - Accessible platforming for newcomers
+    - Straightforward jump and timing mechanics
+    - Low-stress progression
+  tips_and_tricks:
+    - Touch every checkpoint pad clearly so your respawn point updates before moving on.
+    - Line up your camera straight ahead of tricky jumps.
+    - Take a breath after a fall and try the jump again calmly.
+  beginner_guide: Use this style of obby to practice basic jumping, landing on small platforms, and using camera rotation comfortably.
+  advanced_guide: Move through easier stages cleanly without falls and practice smooth jump timing on narrower ledges.
+  strategies:
+    - Always confirm your checkpoint registered before taking a risky jump.
+    - Keep your camera angled slightly downward or level so landing edges are easy to judge.
+  common_mistakes:
+    - Skipping past a checkpoint or assuming it triggered without checking.
+    - Holding sprint/jump recklessly on narrow platforms.
+  faqs:
+    - question: Does Super Fun Obby have checkpoints?
+      answer: Checkpoint-based obbies save progress along the course so falls do not send you to the very start.
+    - question: Is it good for beginners?
+      answer: Yes, checkpoint obstacle courses are a great starting point for platforming.
+
+- id: loomian-legacy
+  slug: loomian-legacy
+  title: Loomian Legacy
+  creator: Llama Train Studio
+  genre: RPG
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Creature-collecting RPG where players explore routes and towns, capture and train Loomians, battle trainers, and challenge battle theaters.
+  objectives: Build a balanced team of Loomians, explore routes and towns, defeat battle theaters, and complete story objectives.
+  gameplay: Players encounter wild Loomians, capture and train them, manage types, stats, and moves in turn-based battles, and progress through story areas.
+  features:
+    - Creature collection, training, and evolution-style growth
+    - Type matchups, stats, and move decisions
+    - Story routes, towns, and battle challenges
+    - Team-building depth
+  tips_and_tricks:
+    - Keep a varied team with different types so you have answers to multiple opponents.
+    - Pay attention to type strengths and weaknesses before picking moves.
+    - Stock up on healing and capture items before exploring long routes.
+  beginner_guide: Start with your starter Loomian, catch a couple of early types to round out your team, and visit healing spots before tough battles.
+  advanced_guide: Plan team synergy, coverage moves, and stats around tough theater battles and competitive matchups.
+  strategies:
+    - Do not rely on only one over-leveled Loomian when type disadvantages can catch you off guard.
+    - Prepare items and team swaps ahead of major battles.
+  common_mistakes:
+    - Entering major battles with low health or zero backup items.
+    - Ignoring type matchups during tough fights.
+  faqs:
+    - question: Is Loomian Legacy an RPG?
+      answer: Yes, it centers on team building, leveling, stats, move choices, and story progression.
+    - question: Why is player count marked Not publicly verified?
+      answer: Live player counts change continuously and are not verified as a fixed number here.
+
+- id: jailbreak
+  slug: jailbreak
+  title: Jailbreak
+  creator: Badimo
+  genre: Adventure
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Around 7.4B+ visits"
+  description: Open-world cops-and-robbers adventure game featuring heists, vehicles, chases, and dynamic objectives across a large map.
+  objectives: Escape prison and pull off robberies as a criminal, or track down and arrest suspects as police while exploring the open world.
+  gameplay: Players drive cars, boats, and aircraft, coordinate or solo robberies, evade or pursue across city and desert areas, and upgrade gear and vehicles.
+  features:
+    - Open-world map with vehicles and chases
+    - Robber and police roles with distinct goals
+    - Heists, escapes, and exploration
+    - Solo and group play options
+  tips_and_tricks:
+    - Learn the map roads, shortcuts, and robbery locations so escapes and pursuits go smoothly.
+    - Use reliable vehicles and keep an eye on your surroundings during escapes or arrests.
+    - Team up with reliable players when tackling multi-step robberies.
+  beginner_guide: Try one role at a time, learn basic controls and vehicle handling, and explore the map without rushing complex heists right away.
+  advanced_guide: Plan escape routes and vehicle swaps ahead of time, time heists cleanly, and coordinate pursuits or getaways with teammates.
+  strategies:
+    - Always have a backup exit plan when entering a robbery spot.
+    - Stay aware of map positioning rather than driving blindly into dead ends.
+  common_mistakes:
+    - Starting a robbery without checking exits or nearby threats.
+    - Driving too fast into tight areas without control.
+  faqs:
+    - question: Can you play as either Criminals or Police?
+      answer: Yes, players can choose sides and experience different objectives in the same open world.
+    - question: What genre is Jailbreak listed under?
+      answer: It is listed under Adventure for its open-world exploration, objectives, and action-packed journeys.
+
+- id: phantom-forces
+  slug: phantom-forces
+  title: Phantom Forces
+  creator: StyLiS Studios
+  genre: FPS
+  difficulty: Hard
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Tactical-leaning fast first-person shooter with large maps, weapon customization, movement mechanics, and objective game modes.
+  objectives: Capture objectives or score eliminations for your team, control key map lanes, and master weapon handling.
+  gameplay: Players fight across multi-lane maps using customizable rifles, carbines, shotguns, PDWs, snipers, and movement techniques like sliding and jumping.
+  features:
+    - Detailed weapon customization and classes
+    - Objective and team shooter modes
+    - Movement mechanics like sliding and leaping
+    - High skill ceiling in aiming and positioning
+  tips_and_tricks:
+    - Learn recoil and effective range for one or two weapons rather than swapping constantly.
+    - Use cover and crouch/slide movement when crossing open sightlines.
+    - Play the objective with your team instead of chasing isolated fights far from the action.
+  beginner_guide: Expect a learning curve—start with controllable weapons, stick near teammates, and focus on map awareness and staying alive.
+  advanced_guide: Fine-tune attachments for your recoil and range preferences, master movement-to-aim transitions, and read map spawns and rotations.
+  strategies:
+    - Hold smart angles near objectives rather than sprinting blindly into contested rooms.
+    - Reload behind cover whenever possible.
+  common_mistakes:
+    - Sprinting around corners without expecting enemies holding angles.
+    - Trying to use sniper rifles at point-blank range in tight rooms without a backup plan.
+  faqs:
+    - question: Why is Phantom Forces rated Hard?
+      answer: Fast movement, recoil control, map knowledge, and experienced opponents create a steep learning curve.
+    - question: Is Phantom Forces an FPS?
+      answer: Yes, it is a first-person shooter with objective and team modes.
+
+- id: zombie-uprising
+  slug: zombie-uprising
+  title: Zombie Uprising
+  creator: Roblox FPS Creators
+  genre: Teamwork
+  difficulty: Intermediate
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Wave-based co-op survival shooter where players team up to fight off zombie waves, unlock weapons, and hold positions together.
+  objectives: Survive incoming waves of zombies, earn points to unlock better weapons and gear, and support teammates through tough rounds.
+  gameplay: Players fight waves of zombies in arena maps, buy stronger weapons or perks with earned points, and coordinate positioning with other players.
+  features:
+    - Wave-based cooperative combat
+    - Weapon and gear progression during matches
+    - Crowd control and positioning play
+    - Team survival focus
+  tips_and_tricks:
+    - Stick near teammates so you can cover each other's flanks and revive if someone goes down.
+    - Save points for meaningful weapon upgrades rather than spending everything on weak options.
+    - Keep moving in wider paths so large crowds cannot surround you.
+  beginner_guide: Stay with the group, aim for steady shots, and save points for a reliable upgrade as waves get tougher.
+  advanced_guide: Manage crowd spacing, coordinate weapon roles with your squad, and time upgrades smoothly between waves.
+  strategies:
+    - Never let a crowd trap you in a dead-end corner.
+    - Cover teammates while reloading or reviving.
+  common_mistakes:
+    - Wandering off alone into a big wave without backup.
+    - Backing into a corner with no escape route.
+  faqs:
+    - question: Why is Zombie Uprising under Teamwork?
+      answer: Coordinating positioning, covering teammates, and surviving waves together makes a big difference.
+    - question: Why is player count marked Not publicly verified?
+      answer: Live player counts are dynamic and not verified as a single static number here.
+
+- id: clone-tycoon-2
+  slug: clone-tycoon-2
+  title: Clone Tycoon 2
+  creator: Ultraw
+  genre: Tycoon
+  difficulty: Beginner
+  featured_popular: false
+  recent_addition: false
+  player_count: "Not publicly verified"
+  visits_note: "Not publicly verified"
+  description: Action-infused tycoon game where players build up their base, deploy clones to fight alongside them, upgrade gear, and battle rivals.
+  objectives: Grow your tycoon base, unlock and upgrade clones and weapons, defeat bosses or rivals, and progress through stages.
+  gameplay: Players step on droppers and buttons to expand their base, summon clones to help in combat, upgrade abilities, and test their setup in fights.
+  features:
+    - Classic tycoon button and base progression
+    - Clone companions that join combat
+    - Weapon and ability upgrades
+    - Accessible action-tycoon loop
+  tips_and_tricks:
+    - Claim cash from your collector regularly so base building keeps moving without delays.
+    - Upgrade core base income and defenses before charging into tough fights.
+    - Use your clones to draw pressure and help clear enemies.
+  beginner_guide: Follow the base buttons in order, collect cash often, and get comfortable with your weapons and clones before taking on tough rivals.
+  advanced_guide: Streamline early base expansion, upgrade combat tools cleanly, and use clone positioning smartly in fights.
+  strategies:
+    - Keep base income growing steadily so upgrades stay affordable.
+    - Avoid fighting strong opponents when your base and gear are still under-leveled.
+  common_mistakes:
+    - Forgetting to collect cash from your base collector and stalling progress.
+    - Rushing into combat before building up basic upgrades.
+  faqs:
+    - question: Is Clone Tycoon 2 a Tycoon game?
+      answer: Yes, it combines classic base-building tycoon progression with clone combat and upgrades.
+    - question: Is it good for beginners?
+      answer: Yes, the tycoon button progression is straightforward and easy to follow.
