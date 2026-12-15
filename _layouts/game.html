@@ -1,0 +1,155 @@
+---
+layout: default
+---
+
+{% assign target_slug = page.game_slug | default: page.slug %}
+{% assign game = nil %}
+{% for item in site.data.games %}
+  {% if item.slug == target_slug %}
+    {% assign game = item %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+
+{% if game %}
+<section class="page-hero game-hero">
+  <div class="container">
+    <p class="breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a> /
+      <a href="{{ '/games-directory/' | relative_url }}">Games Directory</a> /
+      <span>{{ game.title }}</span>
+    </p>
+    <div class="game-hero-badges">
+      <span class="badge badge-genre">{{ game.genre }}</span>
+      <span class="badge badge-difficulty">{{ game.difficulty }}</span>
+    </div>
+    <h1 class="page-title">{{ game.title }}</h1>
+    <p class="page-subtitle">{{ game.description }}</p>
+
+    <dl class="game-meta-grid">
+      <div class="meta-box">
+        <dt>Creator</dt>
+        <dd>{{ game.creator | default: "Not publicly verified" }}</dd>
+      </div>
+      <div class="meta-box">
+        <dt>Genre</dt>
+        <dd>{{ game.genre }}</dd>
+      </div>
+      <div class="meta-box">
+        <dt>Difficulty</dt>
+        <dd>{{ game.difficulty }}</dd>
+      </div>
+      <div class="meta-box">
+        <dt>Player Count</dt>
+        <dd>{{ game.player_count | default: "Not publicly verified" }}</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container game-detail-layout">
+    <div class="game-main-col">
+      <article class="detail-card">
+        <h2>Objectives</h2>
+        <p>{{ game.objectives }}</p>
+      </article>
+
+      <article class="detail-card">
+        <h2>Gameplay</h2>
+        <p>{{ game.gameplay }}</p>
+      </article>
+
+      <article class="detail-card">
+        <h2>Key Features</h2>
+        <ul class="detail-list">
+          {% for feat in game.features %}
+            <li>{{ feat }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-card guide-split">
+        <div class="guide-box">
+          <h2>Beginner Guide</h2>
+          <p>{{ game.beginner_guide }}</p>
+        </div>
+        <div class="guide-box">
+          <h2>Advanced Guide</h2>
+          <p>{{ game.advanced_guide }}</p>
+        </div>
+      </article>
+
+      <article class="detail-card">
+        <h2>Strategies</h2>
+        <ul class="detail-list">
+          {% for strat in game.strategies %}
+            <li>{{ strat }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-card">
+        <h2>Tips &amp; Tricks</h2>
+        <ul class="detail-list">
+          {% for tip in game.tips_and_tricks %}
+            <li>{{ tip }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-card warning-card">
+        <h2>Common Mistakes to Avoid</h2>
+        <ul class="detail-list">
+          {% for mistake in game.common_mistakes %}
+            <li>{{ mistake }}</li>
+          {% endfor %}
+        </ul>
+      </article>
+
+      <article class="detail-card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          {% for faq in game.faqs %}
+            <div class="faq-item">
+              <h3>{{ faq.question }}</h3>
+              <p>{{ faq.answer }}</p>
+            </div>
+          {% endfor %}
+        </div>
+      </article>
+    </div>
+
+    <aside class="game-side-col">
+      <div class="sidebar-card">
+        <h2>More in {{ game.genre }}</h2>
+        <ul class="sidebar-links">
+          {% assign related_count = 0 %}
+          {% for other in site.data.games %}
+            {% if other.genre == game.genre and other.slug != game.slug and related_count < 5 %}
+              <li>
+                <a href="{{ '/games/' | append: other.slug | append: '/' | relative_url }}">{{ other.title }}</a>
+                <span class="mini-meta">{{ other.difficulty }}</span>
+              </li>
+              {% assign related_count = related_count | plus: 1 %}
+            {% endif %}
+          {% endfor %}
+        </ul>
+        <a class="btn btn-secondary btn-full" href="{{ '/games-directory/' | relative_url }}?genre={{ game.genre | url_encode }}">
+          Browse All {{ game.genre }} Games
+        </a>
+      </div>
+    </aside>
+  </div>
+</section>
+{% else %}
+<section class="section">
+  <div class="container">
+    <div class="detail-card">
+      <h1>Game Entry Not Found</h1>
+      <p>We could not find matching game data for <code>{{ target_slug }}</code> in <code>_data/games.yml</code>.</p>
+      <a class="btn btn-primary" href="{{ '/games-directory/' | relative_url }}">Back to Games Directory</a>
+    </div>
+  </div>
+</section>
+{% endif %}
